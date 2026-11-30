@@ -278,7 +278,8 @@ function draw(startD, endD){
     font: { color: '#aab1bd', family: 'Inter, sans-serif', size: 11 },
     scene: {
       xaxis: { title:'Time of day', color:'#8890a0', gridcolor:'#333944', backgroundcolor:'rgba(0,0,0,0)',
-                tickvals:['00:00','04:00','08:00','12:00','16:00','20:00'] },
+                tickvals:['00:00','04:00','08:00','12:00','16:00','20:00'],
+                autorange: 'reversed' },
       yaxis: { title:'Date', color:'#8890a0', gridcolor:'#333944', backgroundcolor:'rgba(0,0,0,0)' },
       zaxis: { title:'Demand (kW)', color:'#8890a0', gridcolor:'#333944', backgroundcolor:'rgba(0,0,0,0)' },
       camera: currentCamera(),
